@@ -1,0 +1,227 @@
+{ "frames": [
+   {
+    "filename": "mimico 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 1000
+   },
+   {
+    "filename": "mimico 1.aseprite",
+    "frame": { "x": 112, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 400
+   },
+   {
+    "filename": "mimico 2.aseprite",
+    "frame": { "x": 224, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 150
+   },
+   {
+    "filename": "mimico 3.aseprite",
+    "frame": { "x": 336, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 150
+   },
+   {
+    "filename": "mimico 4.aseprite",
+    "frame": { "x": 448, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 150
+   },
+   {
+    "filename": "mimico 5.aseprite",
+    "frame": { "x": 560, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 180
+   },
+   {
+    "filename": "mimico 6.aseprite",
+    "frame": { "x": 672, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 180
+   },
+   {
+    "filename": "mimico 7.aseprite",
+    "frame": { "x": 784, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 180
+   },
+   {
+    "filename": "mimico 8.aseprite",
+    "frame": { "x": 0, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 220
+   },
+   {
+    "filename": "mimico 9.aseprite",
+    "frame": { "x": 112, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 550
+   },
+   {
+    "filename": "mimico 10.aseprite",
+    "frame": { "x": 224, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 100
+   },
+   {
+    "filename": "mimico 11.aseprite",
+    "frame": { "x": 336, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 80
+   },
+   {
+    "filename": "mimico 12.aseprite",
+    "frame": { "x": 448, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 100
+   },
+   {
+    "filename": "mimico 13.aseprite",
+    "frame": { "x": 560, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 140
+   },
+   {
+    "filename": "mimico 14.aseprite",
+    "frame": { "x": 672, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 110
+   },
+   {
+    "filename": "mimico 15.aseprite",
+    "frame": { "x": 784, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 140
+   },
+   {
+    "filename": "mimico 16.aseprite",
+    "frame": { "x": 0, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 180
+   },
+   {
+    "filename": "mimico 17.aseprite",
+    "frame": { "x": 112, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 220
+   },
+   {
+    "filename": "mimico 18.aseprite",
+    "frame": { "x": 224, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 300
+   },
+   {
+    "filename": "mimico 19.aseprite",
+    "frame": { "x": 336, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 400
+   },
+   {
+    "filename": "mimico 20.aseprite",
+    "frame": { "x": 448, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 300
+   },
+   {
+    "filename": "mimico 21.aseprite",
+    "frame": { "x": 560, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 250
+   },
+   {
+    "filename": "mimico 22.aseprite",
+    "frame": { "x": 672, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 200
+   },
+   {
+    "filename": "mimico 23.aseprite",
+    "frame": { "x": 784, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 1000
+   }
+ ],
+ "meta": {
+  "app": "https://github.com/LibreSprite/LibreSprite/",
+  "version": "1.1-dev",
+  "image": "mimico.png",
+  "format": "RGBA8888",
+  "size": { "w": 896, "h": 288 },
+  "scale": "1"
+ }
+}

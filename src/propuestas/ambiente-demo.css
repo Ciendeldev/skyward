@@ -1,0 +1,50 @@
+html[data-ambiente-demo=true] body { background: var(--bg); }
+html[data-ambiente-demo=true] body::before { display: none; }
+.demo-paisajes { position: fixed; inset: 0; pointer-events: none; z-index: -1; isolation: isolate; background: var(--bg); }
+.demo-paisajes > div { position: absolute; inset: 0; background-size: cover; background-position: center; image-rendering: pixelated; opacity: 0; transition: opacity 1.4s ease; }
+.demo-paisajes > div[data-visible=true] { opacity: 1; }
+html[data-ambiente-demo=true] #root { position: relative; isolation: isolate; min-height: 100dvh; }
+html[data-ambiente-demo=true] .contenido-app,
+html[data-ambiente-demo=true] .hoja { background: transparent; }
+
+/* Only the surface lets the landscape through: text and pixel art stay opaque.
+   No backdrop blur, so the scenery retains its pixel texture. */
+html[data-ambiente-demo=true] .hoja-cab {
+  background: var(--superficie-ambiente); padding: 16px 20px; border: 1px solid var(--line);
+  border-radius: 16px; box-shadow: 0 4px 28px #24202c16;
+}
+html[data-ambiente-demo=true] .card {
+  background: var(--superficie-ambiente); box-shadow: 0 5px 25px #29213722;
+}
+html[data-ambiente-demo=true] .finance-hero {
+  background: linear-gradient(115deg, var(--superficie-datos) 20%, var(--superficie-ambiente) 72%, var(--superficie-companera));
+  box-shadow: 0 5px 25px #29213722;
+}
+/* Financial summaries and charts get a firmer surface than decorative areas. */
+html[data-ambiente-demo=true] .tile,
+html[data-ambiente-demo=true] .gasto-card,
+html[data-ambiente-demo=true] .evolucion {
+  background: var(--superficie-datos); box-shadow: 0 5px 25px #29213722;
+}
+html[data-ambiente-demo=true] .rail,
+html[data-ambiente-demo=true] .barra-app,
+html[data-ambiente-demo=true] .tabs { background: var(--superficie-navegacion); }
+
+/* Keep the character in the scenery; give its words and controls their own backing. */
+html[data-ambiente-demo=true] .companero-cabecera {
+  background: var(--superficie-datos); border-radius: 18px 18px 0 0;
+}
+html[data-ambiente-demo=true] .companero-globo,
+html[data-ambiente-demo=true] .companero-acciones { background: var(--superficie-datos); }
+html[data-ambiente-demo=true] .companero-otra { color: var(--tx); background: var(--superficie-datos); padding-inline: 12px; }
+
+/* Dialogs and input controls retain their solid theme tokens. */
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  html[data-ambiente-demo=true] {
+    --superficie-ambiente: var(--panel);
+    --superficie-datos: var(--panel);
+    --superficie-navegacion: var(--panel);
+    --superficie-companera: var(--panel);
+  }
+}
+@media (prefers-reduced-motion: reduce) { .demo-paisajes > div { transition: none; } }

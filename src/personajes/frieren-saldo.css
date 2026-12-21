@@ -1,0 +1,41 @@
+/* Escena aislada del saldo: 112×96 a escala entera 2, incluido todo el arco de magia. */
+.finance-hero-side.frieren-saldo-grupo {
+  max-width: 100%;
+  min-width: 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.frieren-saldo {
+  width: 224px;
+  height: 192px;
+  flex: 0 0 224px;
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: transparent;
+  color: var(--li);
+  cursor: pointer;
+}
+.frieren-saldo:hover { background: radial-gradient(ellipse, var(--glow), transparent 70%); }
+.frieren-saldo:focus-visible { outline: 2px solid var(--li); outline-offset: 3px; }
+.frieren-saldo-pista { position: absolute; right: 24px; bottom: 10px; font-size: 13px; opacity: .7; }
+.frieren-saldo-hoja {
+  display: block;
+  width: 224px;
+  height: 192px;
+  background-size: 800% 300%;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+}
+/* La escena conserva sus píxeles; en el teléfono se acomodan las acciones debajo. */
+@media (max-width: 640px) {
+  .finance-hero-side.frieren-saldo-grupo { flex-wrap: wrap; justify-content: center; }
+  .finance-hero-side.frieren-saldo-grupo .finance-hero-actions { flex: 1 1 160px; }
+}
+@media (max-width: 480px) {
+  .finance-hero-side.frieren-saldo-grupo .finance-hero-actions { flex-basis: 100%; max-width: none; }
+}

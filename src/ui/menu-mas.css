@@ -1,0 +1,67 @@
+/* Una misma marca y navegación en el rail y en el panel lateral del celular. */
+.logo-frieren { display: block; flex: 0 0 auto; object-fit: contain; image-rendering: pixelated; }
+.barra-marca-movil { display: none; }
+.ajustes-cabecera[aria-current='page'] { background: var(--glow); border-color: var(--li); }
+.barras-menu { display: flex; flex-direction: column; justify-content: space-between; width: 22px; height: 17px; flex: 0 0 auto; }
+.barras-menu i { display: block; height: 2px; width: 100%; background: currentColor; border-radius: 1px; }
+.abrir-menu, .cerrar-menu {
+  display: inline-flex; align-items: center; justify-content: center;
+  flex: 0 0 44px; width: 44px; height: 44px; padding: 0;
+  border: 1px solid var(--line); border-radius: 12px;
+  background: var(--panel); color: var(--li); cursor: pointer;
+}
+.abrir-menu:hover, .cerrar-menu:hover { background: var(--glow); }
+.cerrar-menu { font: 28px/1 var(--lectura); }
+.menu-lateral {
+  position: fixed; inset: 0 auto 0 0; margin: 0; padding: 0; border: 0;
+  width: min(342px, calc(100vw - 28px)); max-width: none;
+  height: 100dvh; max-height: none; overflow: hidden;
+  color: var(--tx); background: var(--panel); border-right: 1px solid var(--line);
+  border-radius: 0 22px 22px 0; box-shadow: 12px 0 48px #160c292b;
+}
+.menu-lateral[open] { display: block; animation: abrir-panel-lateral 180ms ease-out both; }
+.menu-lateral::backdrop { background: #160c2966; backdrop-filter: blur(2px); }
+.menu-lateral-panel { height: 100%; display: flex; flex-direction: column; min-width: 0; }
+.menu-lateral-cabecera {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  flex: 0 0 auto; padding: max(16px, env(safe-area-inset-top)) 14px 16px;
+  border-bottom: 1px solid var(--line); background: var(--panel);
+}
+.menu-lateral .menu-lateral-marca { min-width: 0; padding: 0; gap: 9px; }
+.menu-lateral .menu-lateral-marca b { font: 600 25px/1.2 'Pixelify Sans', sans-serif; }
+.menu-lateral .menu-lateral-marca small { font: 11px/1.5 var(--lectura); color: var(--tx-dim); margin-top: 3px; }
+.menu-lateral-contenido { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 0 14px max(20px, env(safe-area-inset-bottom)); }
+.menu-lateral .menu-lateral-titulo { font: 600 12px/1.5 var(--lectura); color: var(--tx-dim); margin: 16px 11px 0; }
+.menu-lateral .menu-lateral-nav .nav-i { min-height: 45px; gap: 12px; font: 13px/1.45 var(--lectura); }
+.menu-lateral .menu-lateral-nav .nav-i.on { font-weight: 600; }
+.menu-lateral .menu-lateral-nav .nav-sep { margin-top: 12px; }
+.menu-lateral .menu-lateral-nav .nav-grupo { margin-top: 12px; }
+.menu-lateral .menu-lateral-nuevo { width: 100%; margin-top: 16px; min-height: 44px; }
+.menu-grupo { min-width: 0; }
+.menu-grupo + .menu-grupo { border-top: 1px solid var(--line); margin-top: 9px; padding-top: 3px; }
+.menu-lateral .menu-grupo + .menu-grupo { margin-top: 10px; }
+@keyframes abrir-panel-lateral { from { transform: translateX(-100%); } to { transform: translateX(0); } }
+html[data-animaciones='false'] .menu-lateral[open] { animation: none; }
+@media (prefers-reduced-motion: reduce) { .menu-lateral[open] { animation: none; } }
+@media (max-width: 860px) {
+  .app .barra-app { padding-inline: 12px; column-gap: 8px; }
+  .barra-marca-movil { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .marca-movil-cara { display: flex; align-items: center; gap: 4px; min-width: 0; }
+  .marca-movil-cara b { font: 600 21px/1.2 'Pixelify Sans', sans-serif; color: var(--tx); }
+  .app .barra-preferencias { min-width: 0; margin-left: auto; }
+  .app .barra-preferencias > .ajustes-cabecera {
+    display: inline-flex; align-items: center; justify-content: center; flex: 0 0 44px;
+    width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 12px;
+  }
+  .ajustes-cabecera span { display: none; }
+  .app .barra-preferencias .selector-lila { max-width: 104px; min-height: 44px; padding-inline: 6px; }
+}
+@media (max-width: 380px) {
+  .barra-marca-movil { gap: 5px; }
+  .marca-movil-cara .logo-frieren { width: 32px; height: 32px; }
+  .marca-movil-cara b { font-size: 19px; }
+  .app .barra-preferencias .selector-lila { max-width: 92px; }
+}
+@media (max-width: 340px) {
+  .marca-movil-cara b { display: none; }
+}

@@ -1,0 +1,32 @@
+.frieren-libro {
+  display: inline-block;
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  background: transparent;
+}
+
+.frieren-libro__lienzo {
+  position: absolute;
+  display: block;
+  overflow: visible;
+  shape-rendering: crispEdges;
+  image-rendering: pixelated;
+}
+
+.frieren-libro__lienzo image {
+  image-rendering: pixelated;
+}
+
+.frieren-libro__mangas {
+  fill: #817c91;
+  stroke: #403747;
+  stroke-width: 1;
+  stroke-linejoin: bevel;
+}
+
+.frieren-libro__volumen {
+  transform-box: view-box;
+}

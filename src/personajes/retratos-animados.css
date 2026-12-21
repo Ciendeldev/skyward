@@ -1,0 +1,28 @@
+.retrato-animado {
+  display: inline-block;
+  position: relative;
+  flex: 0 0 auto;
+  vertical-align: bottom;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  contain: paint;
+}
+.retrato-animado > img {
+  display: block;
+  position: absolute;
+  left: 50%;
+  bottom: 8%;
+  transform: translateX(-50%);
+  max-width: 86%;
+  max-height: 84%;
+  width: auto;
+  height: auto;
+  image-rendering: pixelated;
+}
+.retrato-animado-fotograma {
+  display: block;
+  position: absolute;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+}
+:root[data-companeros='false'] .retrato-animado { display: none; }

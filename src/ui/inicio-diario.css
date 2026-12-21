@@ -1,0 +1,110 @@
+/* Inicio de uso diario: importes completos, una lista y detalle bajo demanda. */
+.inicio-diario { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.inicio-diario > .card, .inicio-diario > .gasto-card { margin: 0; }
+.inicio-diario .inicio-cabecera { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin: 0 0 2px; }
+.inicio-cabecera h1 { font-size: 30px; }
+.inicio-diario .card { padding: 18px; }
+.inicio-diario .card-cab { gap: 10px; margin-bottom: 12px; }
+.inicio-diario h2 { font-size: 22px; line-height: 1.25; }
+.inicio-diario .btn { min-height: 44px; }
+.inicio-diario .btn.chico { padding-inline: 10px; white-space: normal; }
+.inicio-diario .card-cab > .btn { flex-shrink: 0; }
+.inicio-saldo { background: linear-gradient(125deg, var(--panel), var(--panel-2)); }
+.inicio-saldo-fila { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.inicio-saldo-fila > div { min-width: 0; }
+.inicio-diario .inicio-saldo h2 { font: 500 13px/1.5 var(--lectura); color: var(--tx-dim); }
+.inicio-saldo-valor { font-size: clamp(25px, 3.2vw, 35px); letter-spacing: -.035em; line-height: 1.25; margin: 4px 0; overflow-wrap: anywhere; }
+.inicio-saldo-fila > .btn { flex-shrink: 0; }
+.inicio-resumen { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; padding: 12px 0; margin: 10px 0 0; border-top: 1px solid var(--line); }
+.inicio-resumen > div { min-width: 0; }
+.inicio-resumen dt { color: var(--tx-dim); font-size: 12px; line-height: 1.4; }
+.inicio-resumen dd { font-variant-numeric: tabular-nums; font-size: 17px; font-weight: 600; margin: 4px 0 0; overflow-wrap: anywhere; }
+.inicio-registrar { width: 100%; margin-top: 4px; }
+.inicio-diario .gasto-card-compacto .card-cab { align-items: center; }
+.inicio-diario .gasto-card-compacto .gasto-distribucion { grid-template-columns: minmax(120px, .55fr) minmax(0, 1.6fr); gap: 18px; }
+.inicio-diario .gasto-card-compacto .gasto-donut { width: 150px; padding: 17px; box-shadow: none; }
+.inicio-diario .gasto-card-compacto .gasto-donut-centro { padding: 5px; }
+.inicio-diario .gasto-card-compacto .gasto-donut-centro strong { font-size: 23px; }
+.inicio-diario .gasto-card-compacto .gasto-categoria { min-height: 54px; gap: 8px; padding: 8px 5px; }
+.inicio-diario .gasto-card-compacto .gasto-orden { display: none; }
+.inicio-diario .gasto-card-compacto .gasto-categoria-nombre { margin-bottom: 5px; line-height: 1.3; }
+.inicio-diario .gasto-card-compacto .gasto-categoria-monto b { font-size: 12px; }
+.inicio-diario .gasto-card-compacto .gasto-categoria-monto { gap: 1px; }
+.inicio-diario .gasto-card-compacto .gasto-chevron { width: 8px; flex-shrink: 0; }
+.gasto-seleccion-compacta { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; margin-top: 12px; border-top: 1px solid var(--line); font-size: 12px; }
+.gasto-seleccion-compacta > span { min-width: 0; }
+.gasto-seleccion-compacta b { display: block; margin-top: 3px; font-variant-numeric: tabular-nums; }
+.inicio-diario .gasto-card-compacto .finance-empty { padding: 12px 5px; gap: 8px; }
+.inicio-diario .gasto-card-compacto .finance-empty-icon { display: none; }
+.inicio-diario .gasto-card-compacto .finance-empty h3 { font-size: 15px; }
+.inicio-compania { min-width: 0; margin-top: -4px; }
+.inicio-compania-toggle { width: 100%; justify-content: flex-start; color: var(--tx-dim); background: var(--panel); }
+.inicio-compania-toggle > span:last-child { margin-left: auto; }
+.inicio-compania #inicio-compania-panel[hidden] { display: none; }
+.inicio-compania .reaccion-gasto { margin: 10px 0 0; }
+.inicio-actividad-filtros { display: inline-flex; flex-wrap: wrap; gap: 4px; background: var(--panel-2); border: 1px solid var(--line); border-radius: 12px; padding: 3px; }
+.inicio-actividad-filtros button { min-height: 40px; padding: 8px 13px; border: 1px solid transparent; border-radius: 9px; background: transparent; color: var(--tx-dim); font: 500 12px/1.4 var(--lectura); cursor: pointer; }
+.inicio-actividad-filtros button.on { color: var(--li); background: var(--panel); border-color: var(--line); }
+.inicio-actividad-fecha { margin: 10px 0 3px; color: var(--tx-faint); font-size: 12px; }
+.inicio-sin-actividad { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-top: 12px; }
+.inicio-sin-actividad p { color: var(--tx-dim); font-size: 13px; }
+.inicio-diario .inicio-actividad .row { padding-block: 11px; }
+.inicio-vencimiento { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; gap: 9px; align-items: center; }
+.inicio-vencimiento .fecha-ico { width: 34px; height: 36px; }
+.inicio-vencimiento .amt { max-width: 135px; overflow-wrap: anywhere; font-size: 13px; }
+.inicio-vencimiento .nm > b { font-size: 13px; }
+.inicio-vencimiento .nm > span { white-space: normal; font-size: 11px; }
+.inicio-vencimiento-acciones { grid-column: 2 / -1; justify-content: flex-end; }
+.inicio-vencimientos-enlaces { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.inicio-alerta { display: flex; align-items: center; gap: 12px; padding: 12px 15px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--tx); text-align: left; cursor: pointer; }
+.inicio-alerta > span:nth-child(2) { flex: 1; min-width: 0; }
+.inicio-alerta b, .inicio-alerta small { display: block; }
+.inicio-alerta b { font-size: 13px; }
+.inicio-alerta small { margin-top: 2px; font-size: 12px; color: var(--tx-dim); }
+.inicio-diario .inicio-mas-mes { padding: 0; }
+.inicio-mas-mes > summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 52px; padding: 13px 18px; color: var(--li); font-size: 14px; cursor: pointer; list-style: none; }
+.inicio-mas-mes > summary::-webkit-details-marker { display: none; }
+.inicio-mas-mes[open] > summary > span { transform: rotate(45deg); }
+.inicio-detalles-mes { padding: 0 18px 18px; }
+.inicio-detalles-mes > .finance-note + .finance-note { margin-top: 5px; }
+.inicio-detalle-bloque { padding-top: 18px; margin-top: 18px; border-top: 1px solid var(--line); }
+.inicio-detalle-bloque h3 { font-size: 16px; }
+.inicio-presupuestos { display: flex; flex-direction: column; gap: 14px; }
+.inicio-diario .inicio-detalles-mes .evolucion { margin: 18px 0 0 !important; padding: 18px 0 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none; }
+@media (min-width: 1000px) {
+  .inicio-diario { max-width: 1000px; margin-inline: auto; }
+  .inicio-registrar { width: auto; min-width: 210px; }
+}
+@media (max-width: 600px) {
+  .inicio-diario { gap: 12px; }
+  .inicio-diario .card { padding: 14px; }
+  .inicio-cabecera h1 { font-size: 27px; }
+  .inicio-diario h2 { font-size: 20px; }
+  .inicio-diario .card-cab { margin-bottom: 8px; }
+  .inicio-diario .card-cab > .btn { font-size: 11px; }
+  .inicio-saldo-fila { align-items: flex-start; gap: 8px; }
+  .inicio-saldo-fila > .btn { font-size: 11px; max-width: 87px; padding: 7px 8px; }
+  .inicio-resumen { gap: 8px; padding-block: 10px; margin-top: 9px; }
+  .inicio-resumen dd { font-size: 15px; }
+  .inicio-diario .gasto-card-compacto .gasto-distribucion { grid-template-columns: 98px minmax(0, 1fr); gap: 10px; }
+  .inicio-diario .gasto-card-compacto .gasto-donut { width: 98px; padding: 11px; }
+  .inicio-diario .gasto-card-compacto .gasto-donut-centro strong { font-size: 18px; }
+  .inicio-diario .gasto-card-compacto .gasto-donut-centro > span { font-size: 10px; }
+  .inicio-diario .gasto-card-compacto .gasto-donut-centro small { font-size: 9px; }
+  .inicio-diario .gasto-card-compacto .gasto-categoria { gap: 5px; padding: 7px 3px; }
+  .inicio-diario .gasto-card-compacto .gasto-categoria-nombre { font-size: 12px; }
+  .inicio-diario .gasto-card-compacto .nombre-categoria-significado { font-size: 10px; }
+  .inicio-diario .gasto-card-compacto .gasto-categoria-monto b { font-size: 11px; }
+  .inicio-diario .gasto-card-compacto .gasto-categoria-monto small { font-size: 10px; }
+  .inicio-diario .gasto-card-compacto .gasto-chevron { display: none; }
+  .inicio-diario .inicio-mas-mes { padding: 0; }
+  .inicio-mas-mes > summary { padding-inline: 14px; }
+  .inicio-detalles-mes { padding-inline: 14px; }
+}
+@media (max-width: 360px) {
+  .inicio-diario .gasto-card-compacto .gasto-distribucion { grid-template-columns: 80px minmax(0, 1fr); gap: 7px; }
+  .inicio-diario .gasto-card-compacto .gasto-donut { width: 80px; padding: 9px; }
+  .inicio-diario .gasto-card-compacto .gasto-donut-centro strong { font-size: 15px; }
+  .inicio-vencimiento { grid-template-columns: 30px minmax(0, 1fr); }
+  .inicio-vencimiento .amt { grid-column: 2; }
+}

@@ -1,0 +1,8 @@
+{
+  "algoritmo": "sha256",
+  "archivos": {
+    "tranquila.png": "558b184cae39923e1adc813138e7cd6ab477d4b0e6a7045d4104e96f50ca42b0",
+    "mimico.png": "a322e7e221a21763a05fe80f231ed49d6277e1dd4a5003911f26d6e0571aaedb",
+    "magia.png": "108497d0bcdcbf7b7914d460767519fc21414d656e5cf03cb329b6f028d28734"
+  }
+}

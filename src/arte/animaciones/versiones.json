@@ -1,0 +1,11 @@
+{
+  "algoritmo": "sha256",
+  "archivos": {
+    "frieren.png": "0ab699f27404571cbae35cef766b27fa8e339b4967ec5fde609194b4f2431b8d",
+    "fern.png": "40723a750c50a72cb990e1b6207b9eddd4a2d15c972b12aab99b2ba03e1aa855",
+    "stark.png": "566964b493dec30a26f13e5d6caba426d5f0023d53252fe0b1f1c6c679eb600c",
+    "himmel.png": "a01db1732b1c5c80cd6d51b5b043e46daa45821cd97cbb9fa6f9868c27f5573e",
+    "heiter.png": "c77d559d480286a2783ce228e2faeefcacb4442b4c076bf20fe20d1da6e97da5",
+    "eisen.png": "c62f4bb9e6ad6ba49e44bd9be227faeddbfaf8d19c935f6f24115db20cf53d04"
+  }
+}

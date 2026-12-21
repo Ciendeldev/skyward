@@ -1,0 +1,16 @@
+.claude
+referencia
+herramientas/**
+!herramientas/generar-pwa.mjs
+!herramientas/worker-pwa.mjs
+**/*.aseprite
+docs
+tests
+node_modules
+dist
+.env*
+**/.env*
+supabase
+*.log
+*.tsbuildinfo
+preview-qa.png

@@ -1,0 +1,9 @@
+.gasto-donut { position: relative; }
+.gasto-donut-sectores { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.gasto-donut-sector { cursor: pointer; stroke: transparent; stroke-width: .7; transition: opacity .15s; }
+.gasto-donut-sector:hover { opacity: .8; }
+.gasto-donut-sector:focus-visible { outline: none; stroke: var(--tx); stroke-width: 1.4; }
+.gasto-donut-sector[aria-pressed=true] { stroke: var(--panel); stroke-width: 1.2; }
+.gasto-donut-sector[aria-pressed=true]:focus-visible { stroke: var(--tx); }
+.gasto-donut-centro { position: relative; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .gasto-donut-sector { transition: none; } }

@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Skyward · Gastos y ahorros",
+  "short_name": "Skyward",
+  "description": "Tus gastos, cuentas y ahorros, acompañados por Frieren.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#21182f",
+  "theme_color": "#705092",
+  "icons": [
+    { "src": "/icons/skyward.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

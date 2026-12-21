@@ -1,0 +1,10 @@
+.buscar-proveedor{margin:8px 0 20px;border:1px solid var(--line);border-radius:12px;padding:0 14px;background:var(--panel)}
+.buscar-proveedor>summary{padding:14px 0;cursor:pointer;font-size:13px;color:var(--li);line-height:1.5}
+.buscar-proveedor-filtros{display:grid;grid-template-columns:1fr 1fr;gap:12px;min-width:0}
+.buscar-proveedor-filtros>.campo{min-width:0}
+.buscar-proveedor-resultados{max-height:270px;overflow:auto;display:grid;gap:5px;margin:10px 0;scrollbar-color:var(--li) transparent}
+.buscar-proveedor-resultados>button{width:100%;min-height:54px;display:flex;justify-content:space-between;align-items:center;text-align:left;gap:12px;border:1px solid var(--line);border-radius:8px;padding:10px 12px;color:var(--tx);background:var(--panel);cursor:pointer}
+.buscar-proveedor-resultados>button:hover,.buscar-proveedor-resultados>button:focus-visible{background:var(--glow);border-color:var(--li);outline:2px solid var(--li);outline-offset:-2px}
+.buscar-proveedor-resultados b{display:block;font-size:13px;font-weight:600;overflow-wrap:anywhere}
+.buscar-proveedor-resultados small{font-size:11px;color:var(--tx-dim);display:block;line-height:1.5;margin-top:3px}
+@media(max-width:480px){.buscar-proveedor-filtros{grid-template-columns:1fr;gap:0}}

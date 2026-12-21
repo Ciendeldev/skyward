@@ -1,0 +1,34 @@
+.barra-app .inicio-fecha-trigger {
+  display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; background: var(--panel); color: var(--tx-dim); text-align: left;
+  font: 13px/1.45 var(--lectura); cursor: pointer; min-height: 44px; max-width: 100%;
+}
+.inicio-fecha-trigger time::first-letter { text-transform: uppercase; }
+.inicio-fecha-trigger:hover { border-color: var(--li); color: var(--tx); }
+.calendario-fecha-mes { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.calendario-fecha-mes strong { text-align: center; font-size: 15px; }
+.calendario-fecha-mes .btn { min-width: 44px; min-height: 44px; font-size: 24px; padding: 3px 10px; }
+.calendario-fecha-ayuda { font-size: 12px; color: var(--tx-dim); line-height: 1.5; margin: 12px 0; }
+.calendario-fecha-dias { border-collapse: separate; border-spacing: 2px 4px; table-layout: fixed; width: 100%; margin-bottom: 16px; }
+.calendario-fecha-dias th { font-size: 10px; font-weight: 600; color: var(--tx-dim); padding: 4px 0; overflow-wrap: anywhere; }
+.calendario-fecha-dias td { padding: 0; text-align: center; }
+.calendario-fecha-dias button {
+  display: block; width: 100%; min-height: 42px; padding: 4px 0; border-radius: 7px; border: 1px solid transparent;
+  background: transparent; color: var(--tx); font: 14px/1 var(--lectura); cursor: pointer;
+}
+.calendario-fecha-dias button.hoy { border-color: var(--li); }
+.calendario-fecha-dias button.elegido { background: var(--li); color: var(--bg); font-weight: 600; }
+.calendario-fecha-dias button:hover { background: var(--glow); color: var(--tx); }
+.calendario-fecha-dias button:focus-visible, .inicio-fecha-trigger:focus-visible { outline: 2px solid var(--li); outline-offset: 2px; }
+.inicio-periodo { display: flex; flex-direction: column; gap: 5px; align-items: flex-end; }
+.inicio-periodo > small { font: 12px/1.4 var(--lectura); color: var(--tx-dim); }
+.inicio-dia { margin: 0 0 22px; }
+.inicio-dia .card-cab { flex-wrap: wrap; gap: 6px; }
+.inicio-dia .card-cab p, .inicio-dia-vacio { font-size: 13px; line-height: 1.5; color: var(--tx-dim); }
+@media (max-width: 860px) {
+  .barra-app:has(.inicio-fecha-trigger) { flex-wrap: wrap; }
+  .barra-app .inicio-fecha-trigger { order: 3; flex-basis: 100%; font-size: 12px; }
+}
+@media (max-width: 480px) {
+  .inicio-periodo { align-items: flex-start; }
+}

@@ -1,0 +1,17 @@
+export const revisionGeneral: Record<string, { pt: string; en: string; ja: string }> = {
+  'Revisá las cotizaciones de las monedas antes de guardar.': { pt: 'Revise as cotações das moedas antes de salvar.', en: 'Check the exchange rates before saving.', ja: '保存する前に為替レートを確認してください。' },
+  'Valor de tu tiempo': { pt: 'Valor do seu tempo', en: 'Value of your time', ja: '時間の価値' },
+  'El importe debe ser mayor que cero en la moneda elegida.': { pt: 'O valor deve ser maior que zero na moeda escolhida.', en: 'The amount must be greater than zero in the selected currency.', ja: '選択した通貨で0より大きい金額を入力してください。' },
+  'Revisá las fechas del préstamo y de sus pagos.': { pt: 'Revise as datas do empréstimo e dos pagamentos.', en: 'Check the loan and payment dates.', ja: '貸借と返済の日付を確認してください。' },
+  'La cuenta ya no está disponible. Elegí otra cuenta.': { pt: 'A conta não está mais disponível. Escolha outra conta.', en: 'This account is no longer available. Choose another account.', ja: 'この口座は利用できません。別の口座を選択してください。' },
+  'La moneda y el sentido quedan fijos porque esta deuda tiene pagos.': { pt: 'A moeda e a direção ficam fixas porque esta dívida tem pagamentos.', en: 'The currency and lending direction cannot change because this debt has payments.', ja: '返済の記録があるため、通貨と貸し借りの方向は変更できません。' },
+  'El total no puede ser menor que los pagos ya registrados.': { pt: 'O total não pode ser menor que os pagamentos já registrados.', en: 'The total cannot be less than the payments already recorded.', ja: '総額を返済済みの金額より少なくすることはできません。' },
+  'El pago supera lo que queda pendiente. Revisá el importe.': { pt: 'O pagamento supera o saldo pendente. Revise o valor.', en: 'The payment exceeds the remaining balance. Check the amount.', ja: '返済額が残額を超えています。金額を確認してください。' },
+  'Esta deuda ya no está disponible.': { pt: 'Esta dívida não está mais disponível.', en: 'This debt is no longer available.', ja: 'この貸借は利用できません。' },
+  'No se pudo guardar. Intentá de nuevo.': { pt: 'Não foi possível salvar. Tente novamente.', en: 'Could not save. Try again.', ja: '保存できませんでした。もう一度お試しください。' },
+  'Elegí un límite para empezar. Todavía no hay un presupuesto que superar.': { pt: 'Escolha um limite para começar. Ainda não há um orçamento para ultrapassar.', en: 'Choose a limit to get started. There is no budget to exceed yet.', ja: 'まず上限を設定しましょう。まだ予算は設定されていません。' },
+  'Sin límites definidos': { pt: 'Sem limites definidos', en: 'No limits set', ja: '上限未設定' },
+  'Se pasó del total del mes. No hace falta que me lo explique, pero anótelo.': { pt: 'Passou do total do mês. Não precisa me explicar, mas anote.', en: 'You went over the monthly total. No need to explain it to me, but write it down.', ja: '月の予算を超えました。説明は結構ですが、記録はしてください。' },
+  'A este ritmo termina el mes en {proyectado}. El límite es {limite}. Todavía está a tiempo.': { pt: 'Neste ritmo, o mês termina em {proyectado}. O limite é {limite}. Ainda dá tempo.', en: 'At this pace, the month will end at {proyectado}. The limit is {limite}. There is still time.', ja: 'このペースでは月末に{proyectado}になります。上限は{limite}です。まだ間に合います。' },
+  'A cada categoría le toca un límite. Cuando el sobre se vacía, se vacía.': { pt: 'Cada categoria tem seu limite. Quando o envelope esvazia, esvazia.', en: 'Each category gets a limit. When the envelope is empty, it is empty.', ja: '各カテゴリに上限を。封筒が空になったら、そこまでです。' },
+}

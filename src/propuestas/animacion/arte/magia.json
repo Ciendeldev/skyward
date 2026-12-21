@@ -1,0 +1,227 @@
+{ "frames": [
+   {
+    "filename": "magia 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 1100
+   },
+   {
+    "filename": "magia 1.aseprite",
+    "frame": { "x": 112, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 450
+   },
+   {
+    "filename": "magia 2.aseprite",
+    "frame": { "x": 224, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 140
+   },
+   {
+    "filename": "magia 3.aseprite",
+    "frame": { "x": 336, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 130
+   },
+   {
+    "filename": "magia 4.aseprite",
+    "frame": { "x": 448, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 150
+   },
+   {
+    "filename": "magia 5.aseprite",
+    "frame": { "x": 560, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 220
+   },
+   {
+    "filename": "magia 6.aseprite",
+    "frame": { "x": 672, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 160
+   },
+   {
+    "filename": "magia 7.aseprite",
+    "frame": { "x": 784, "y": 0, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 120
+   },
+   {
+    "filename": "magia 8.aseprite",
+    "frame": { "x": 0, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 100
+   },
+   {
+    "filename": "magia 9.aseprite",
+    "frame": { "x": 112, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 100
+   },
+   {
+    "filename": "magia 10.aseprite",
+    "frame": { "x": 224, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 100
+   },
+   {
+    "filename": "magia 11.aseprite",
+    "frame": { "x": 336, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 140
+   },
+   {
+    "filename": "magia 12.aseprite",
+    "frame": { "x": 448, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 240
+   },
+   {
+    "filename": "magia 13.aseprite",
+    "frame": { "x": 560, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 180
+   },
+   {
+    "filename": "magia 14.aseprite",
+    "frame": { "x": 672, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 140
+   },
+   {
+    "filename": "magia 15.aseprite",
+    "frame": { "x": 784, "y": 96, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 140
+   },
+   {
+    "filename": "magia 16.aseprite",
+    "frame": { "x": 0, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 130
+   },
+   {
+    "filename": "magia 17.aseprite",
+    "frame": { "x": 112, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 130
+   },
+   {
+    "filename": "magia 18.aseprite",
+    "frame": { "x": 224, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 150
+   },
+   {
+    "filename": "magia 19.aseprite",
+    "frame": { "x": 336, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 180
+   },
+   {
+    "filename": "magia 20.aseprite",
+    "frame": { "x": 448, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 250
+   },
+   {
+    "filename": "magia 21.aseprite",
+    "frame": { "x": 560, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 300
+   },
+   {
+    "filename": "magia 22.aseprite",
+    "frame": { "x": 672, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 400
+   },
+   {
+    "filename": "magia 23.aseprite",
+    "frame": { "x": 784, "y": 192, "w": 112, "h": 96 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 112, "h": 96 },
+    "sourceSize": { "w": 112, "h": 96 },
+    "duration": 1000
+   }
+ ],
+ "meta": {
+  "app": "https://github.com/LibreSprite/LibreSprite/",
+  "version": "1.1-dev",
+  "image": "magia.png",
+  "format": "RGBA8888",
+  "size": { "w": 896, "h": 288 },
+  "scale": "1"
+ }
+}

@@ -1,0 +1,68 @@
+import type { IdiomaAcceso } from '../propuestas/acceso/textosAcceso'
+
+const es = {
+  conectar: 'Conectando tu cuenta…', preparar: 'Abriendo tus cuentas…', errorAbrir: 'No se pudieron abrir tus datos. Volvé a intentar.',
+  reintentar: 'Reintentar', salir: 'Cerrar sesión', cerrar: 'Cerrar', cuenta: 'Tu cuenta', sincronizar: 'Sincronizar ahora',
+  cargando: 'Conectando', sincronizado: 'Datos sincronizados', pendiente: 'Cambios guardados en este dispositivo',
+  conflicto: 'Hay dos versiones de tus datos', error: 'No se pudo sincronizar',
+  revisar: 'Revisar versiones', explicacionConflicto: 'Este dispositivo y la nube tienen cambios diferentes. Descargá ambas copias y elegí qué versión continuar. La otra copia queda conservada.',
+  bajarLocal: 'Descargar copia de este dispositivo', bajarRemoto: 'Descargar copia de la nube',
+  elegirLocal: 'Continuar con este dispositivo', elegirRemoto: 'Continuar con la nube',
+  confirmLocal: '¿Usar los datos de este dispositivo en la nube? La otra versión quedará guardada como copia.',
+  confirmRemoto: '¿Cargar la versión de la nube en este dispositivo? Los cambios locales quedarán guardados como copia.',
+  errorAcceso: 'No pudimos iniciar sesión. Revisá el correo o usuario y la contraseña.',
+  errorRed: 'No se pudo conectar. Revisá tu conexión e intentá de nuevo.',
+  saliendo: 'Cerrando sesión…', errorSalir: 'No se pudo cerrar la sesión. Volvé a intentarlo.',
+  errorRegistro: 'No se pudo crear la cuenta. Probá otro nombre de usuario o iniciá sesión si ya tenés una cuenta.',
+  enviado: 'Revisá tu correo para confirmar la cuenta y empezar.',
+  recuperacion: 'Si ese correo tiene una cuenta, recibirá un enlace para recuperar el acceso.',
+  errorCorreo: 'No se pudo enviar el correo. Intentá más tarde.',
+  claveGuardada: 'Contraseña actualizada.', errorClave: 'No se pudo actualizar la contraseña. Solicitá un nuevo enlace.',
+  esperar: 'Esperá unos minutos antes de volver a intentar.', sinConfig: 'La conexión de la cuenta todavía se está configurando.',
+  soloPropia: 'Tus datos pertenecen a esta cuenta.', copias: 'Copias de conflictos', sinCopias: 'No hay versiones pendientes.',
+  abrirLocal: 'Datos anteriores de este navegador',
+}
+type Textos = typeof es
+const pt: Textos = {
+  conectar:'Conectando sua conta…', preparar:'Abrindo suas contas…',errorAbrir:'Não foi possível abrir seus dados. Tente novamente.',
+  reintentar:'Tentar novamente',salir:'Sair',cerrar:'Fechar',cuenta:'Sua conta',sincronizar:'Sincronizar agora',
+  cargando:'Conectando',sincronizado:'Dados sincronizados',pendiente:'Alterações salvas neste dispositivo',conflicto:'Há duas versões dos seus dados',error:'Não foi possível sincronizar',
+  revisar:'Revisar versões',explicacionConflicto:'Este dispositivo e a nuvem têm alterações diferentes. Baixe as duas cópias e escolha qual versão continuar. A outra cópia será preservada.',
+  bajarLocal:'Baixar cópia deste dispositivo',bajarRemoto:'Baixar cópia da nuvem',elegirLocal:'Continuar com este dispositivo',elegirRemoto:'Continuar com a nuvem',
+  confirmLocal:'Usar os dados deste dispositivo na nuvem? A outra versão será salva como cópia.',confirmRemoto:'Carregar a versão da nuvem neste dispositivo? As alterações locais serão salvas como cópia.',
+  errorAcceso:'Não foi possível entrar. Confira o e-mail ou usuário e a senha.',errorRed:'Não foi possível conectar. Confira sua conexão e tente novamente.',
+  saliendo:'Saindo…',errorSalir:'Não foi possível sair da conta. Tente novamente.',
+  errorRegistro:'Não foi possível criar a conta. Tente outro nome de usuário ou entre se já tiver uma conta.',enviado:'Confira seu e-mail para confirmar a conta e começar.',
+  recuperacion:'Se houver uma conta com esse e-mail, ela receberá um link para recuperar o acesso.',errorCorreo:'Não foi possível enviar o e-mail. Tente mais tarde.',
+  claveGuardada:'Senha atualizada.',errorClave:'Não foi possível atualizar a senha. Solicite um novo link.',esperar:'Espere alguns minutos antes de tentar novamente.',
+  sinConfig:'A conexão da conta ainda está sendo configurada.',soloPropia:'Seus dados pertencem a esta conta.',copias:'Cópias de conflitos',sinCopias:'Não há versões pendentes.',abrirLocal:'Dados anteriores deste navegador',
+}
+const en: Textos = {
+  conectar:'Connecting your account…',preparar:'Opening your accounts…',errorAbrir:'Your data could not be opened. Please try again.',
+  reintentar:'Try again',salir:'Sign out',cerrar:'Close',cuenta:'Your account',sincronizar:'Sync now',
+  cargando:'Connecting',sincronizado:'Data synced',pendiente:'Changes saved on this device',conflicto:'There are two versions of your data',error:'Could not sync',
+  revisar:'Review versions',explicacionConflicto:'This device and the cloud contain different changes. Download both copies and choose which version to continue with. The other copy is preserved.',
+  bajarLocal:'Download this device’s copy',bajarRemoto:'Download the cloud copy',elegirLocal:'Continue with this device',elegirRemoto:'Continue with the cloud',
+  confirmLocal:'Use this device’s data in the cloud? The other version will be kept as a backup.',confirmRemoto:'Load the cloud version on this device? Local changes will be kept as a backup.',
+  errorAcceso:'Could not sign in. Check your email or username and password.',errorRed:'Could not connect. Check your connection and try again.',
+  saliendo:'Signing out…',errorSalir:'Could not sign out. Please try again.',
+  errorRegistro:'Could not create your account. Try another username, or sign in if you already have an account.',enviado:'Check your email to confirm your account and get started.',
+  recuperacion:'If that email has an account, it will receive a recovery link.',errorCorreo:'The email could not be sent. Try again later.',
+  claveGuardada:'Password updated.',errorClave:'Could not update your password. Request a new link.',esperar:'Wait a few minutes before trying again.',
+  sinConfig:'The account connection is still being configured.',soloPropia:'Your data belongs to this account.',copias:'Conflict backups',sinCopias:'There are no pending versions.',abrirLocal:'Previous data in this browser',
+}
+const ja: Textos = {
+  conectar:'アカウントに接続中…',preparar:'データを開いています…',errorAbrir:'データを開けませんでした。もう一度お試しください。',
+  reintentar:'再試行',salir:'ログアウト',cerrar:'閉じる',cuenta:'アカウント',sincronizar:'今すぐ同期',
+  cargando:'接続中',sincronizado:'同期済み',pendiente:'変更はこの端末に保存済み',conflicto:'データが２つの版に分かれています',error:'同期できませんでした',
+  revisar:'版を確認',explicacionConflicto:'この端末とクラウドに異なる変更があります。両方のコピーを保存し、使う版を選んでください。もう一方もコピーとして残ります。',
+  bajarLocal:'この端末のコピーを保存',bajarRemoto:'クラウドのコピーを保存',elegirLocal:'この端末の版を使う',elegirRemoto:'クラウドの版を使う',
+  confirmLocal:'この端末のデータをクラウドで使いますか？もう一方はコピーとして保存されます。',confirmRemoto:'クラウドの版をこの端末に読み込みますか？端末の変更はコピーとして保存されます。',
+  errorAcceso:'ログインできませんでした。メールアドレスまたはユーザー名とパスワードをご確認ください。',errorRed:'接続できませんでした。接続を確認して再試行してください。',
+  saliendo:'ログアウト中…',errorSalir:'ログアウトできませんでした。もう一度お試しください。',
+  errorRegistro:'アカウントを作成できませんでした。別のユーザー名を試すか、既存のアカウントでログインしてください。',enviado:'メールでアカウントを確認して始めましょう。',
+  recuperacion:'そのメールアドレスにアカウントがある場合、復旧リンクが届きます。',errorCorreo:'メールを送信できませんでした。後でもう一度お試しください。',
+  claveGuardada:'パスワードを更新しました。',errorClave:'パスワードを更新できませんでした。新しいリンクを申請してください。',esperar:'数分待ってからもう一度お試しください。',
+  sinConfig:'アカウント接続を設定中です。',soloPropia:'データはこのアカウントに属しています。',copias:'競合のバックアップ',sinCopias:'未解決の版はありません。',abrirLocal:'このブラウザの以前のデータ',
+}
+export function textosNube(idioma: IdiomaAcceso) { return {es,pt,en,ja}[idioma] }

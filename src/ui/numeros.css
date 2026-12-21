@@ -1,0 +1,33 @@
+/* Original digit outlines only. Currency signs, punctuation and words use fallback. */
+@font-face {
+  font-family: 'Skyward Digits';
+  src: url('../arte/fuentes/skyward-digits.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0030-0039;
+}
+
+:root { --digitos-pixel: 'Skyward Digits', var(--lectura, 'Noto Sans'), sans-serif; }
+
+/* Large amounts and the explicit opt-in class. Small transaction rows stay Noto. */
+.finance-hero-value.num,
+.cuenta-saldo.num,
+.tile .v,
+.monto-grande,
+.saldo-grande,
+.propuesta-saldo strong,
+.numero-pixel {
+  font-family: var(--digitos-pixel) !important;
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: 'tnum' 1;
+  font-synthesis: none;
+  letter-spacing: 0;
+}
+
+/* Existing display text keeps its Latin/Japanese family; only its 0–9 change. */
+h1.pixel, h2.pixel, h3.pixel, .pixel {
+  font-family: 'Skyward Digits', var(--pixel, 'Pixelify Sans'), sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-synthesis: none;
+}

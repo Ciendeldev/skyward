@@ -1,0 +1,3 @@
+.paisaje-vivo { position: absolute; inset: 0; overflow: hidden; pointer-events: none; background-position: center; background-size: cover; image-rendering: pixelated; }
+.paisaje-vivo canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.paisaje-vivo[data-pausado=true] canvas { visibility: hidden; }

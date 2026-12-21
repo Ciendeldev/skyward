@@ -1,0 +1,155 @@
+/* Base de los retratos y sus escenas. Las escenas grandes usan las hojas de
+   fotogramas de RetratoAnimado; las miniaturas conservan el PNG original. */
+html .chibi.personaje {
+  --personaje-color: var(--li);
+  position: relative;
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: center;
+  flex: 0 0 auto;
+  isolation: isolate;
+  transform: none;
+}
+html .chibi.personaje img {
+  position: relative;
+  z-index: 2;
+  max-width: none;
+  object-fit: contain;
+  image-rendering: pixelated;
+  transform: none;
+  filter: none;
+  animation: none;
+}
+html .personaje.con-escena img { margin-bottom: 7px; }
+html .personaje-frieren { --personaje-color: var(--mint); }
+html .personaje-fern { --personaje-color: var(--li); }
+html .personaje-stark { --personaje-color: var(--rose); }
+html .personaje-himmel { --personaje-color: var(--li-2); }
+html .personaje-heiter { --personaje-color: var(--gold); }
+html .personaje-eisen { --personaje-color: var(--tx-dim); }
+.personaje-suelo {
+  position: absolute;
+  bottom: 3px;
+  left: 18%;
+  width: 64%;
+  height: 5px;
+  background: var(--line);
+  box-shadow: 4px 4px 0 var(--bg-2), -4px 2px 0 var(--bg-2);
+}
+.personaje-suelo::before, .personaje-suelo::after {
+  content: '';
+  position: absolute;
+  width: 3px;
+  height: 5px;
+  bottom: 4px;
+  background: var(--personaje-color);
+  opacity: .6;
+}
+.personaje-suelo::before { left: -5px; box-shadow: -3px 2px 0 var(--personaje-color); }
+.personaje-suelo::after { right: -6px; height: 3px; }
+.personaje-particula {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  z-index: 1;
+  background: var(--personaje-color);
+  opacity: .38;
+}
+.personaje-particula.p1 { left: 8%; top: 27%; }
+.personaje-particula.p2 { right: 9%; top: 47%; }
+html .chibi.personaje.gesto-happy img { animation: paso-contento 560ms steps(4, end) 1; }
+html .chibi.personaje.gesto-cheer img { animation: paso-celebracion 1100ms steps(5, end) 1; }
+html .chibi.personaje.gesto-shock img { animation: paso-atencion 460ms steps(3, end) 1; }
+html .chibi.personaje.gesto-smug img { animation: paso-contento 620ms steps(4, end) 1; }
+html .chibi.personaje.gesto-happy .personaje-particula,
+html .chibi.personaje.gesto-cheer .personaje-particula { animation: chispa-camino 1100ms steps(4, end) 1; }
+html .chibi.personaje .personaje-particula.p2 { animation-delay: 120ms; }
+@keyframes paso-contento { 0%, 100% { transform: translateY(0); } 45% { transform: translateY(-3px); } }
+@keyframes paso-celebracion { 0%, 45%, 100% { transform: translateY(0); } 22% { transform: translateY(-6px); } 70% { transform: translateY(-3px); } }
+@keyframes paso-atencion { 0%, 100% { transform: translateX(0); } 33% { transform: translateX(-2px); } 66% { transform: translateX(2px); } }
+@keyframes chispa-camino { 0% { opacity: .25; transform: translateY(0); } 55% { opacity: .8; transform: translateY(-4px); } 100% { opacity: .38; transform: translateY(0); } }
+
+html .companero-card { position: relative; padding-right: 18px; container-type: inline-size; container-name: charla; }
+.companero-card .charla-quien { padding-right: 22px; }
+.companero-card .charla { align-items: center; }
+.companero-card .charla-cara {
+  width: 96px;
+  height: 96px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+html .companero-card .charla-cara .personaje { max-width: 100%; transform: none; animation: none; }
+.companero-cerrar {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  color: var(--tx-dim);
+  background: transparent;
+  font: inherit;
+  font-size: 22px;
+  cursor: pointer;
+}
+.companero-cerrar:hover { background: var(--bg-2); color: var(--tx); }
+.companero-card > .companero-cerrar { position: absolute; top: 6px; right: 6px; }
+/* Una columna de ajustes puede ser estrecha incluso en un monitor grande. */
+@container charla (max-width: 280px) {
+  .companero-card .charla { flex-direction: column; gap: 8px; }
+  .companero-card .charla-cara { align-self: center; }
+  .companero-card .charla-texto { align-self: stretch; }
+  .companero-card .charla-quien { padding-right: 0; }
+}
+
+/* App sitúa esta región dentro de main: los avisos nunca flotan sobre los datos. */
+html .avisos.companero-avisos {
+  position: static;
+  width: 100%;
+  transform: none;
+  display: flex;
+  gap: 8px;
+  margin: 0;
+}
+html .avisos.companero-avisos:not(:empty) { margin-bottom: 14px; }
+html .aviso.companero-aviso {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--tx);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: none;
+  padding: 10px 10px 10px 14px;
+  animation: none;
+}
+.companero-aviso .aviso-contenido { flex: 1; min-width: 0; }
+.companero-aviso .aviso-resultado { font-weight: 500; font-size: 14px; }
+.companero-aviso .aviso-reaccion { margin-top: 2px; color: var(--tx-dim); font-size: 14px; line-height: 1.5; }
+.companero-aviso .aviso-reaccion b { color: var(--li); font-weight: 500; }
+.companero-aviso .aviso-accion { color: var(--li); padding: 8px; }
+.companero-aviso .personaje { align-self: flex-end; }
+
+:root[data-companeros="false"] .chibi.personaje,
+:root[data-companeros="false"] .companero-card,
+:root[data-companeros="false"] .companero-celebracion,
+:root[data-companeros="false"] .aviso-reaccion { display: none; }
+:root[data-companeros="false"] .companero-aviso:not(:has(.aviso-resultado)):not(:has(.aviso-accion)) { display: none; }
+:root[data-animaciones="false"] .chibi.personaje img,
+:root[data-animaciones="false"] .chibi.personaje .personaje-particula { animation: none !important; transform: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  html .chibi.personaje img, html .chibi.personaje .personaje-particula { animation: none !important; transform: none !important; }
+}
+@media (max-width: 480px) {
+  .companero-card .charla { gap: 10px; }
+  .companero-card .charla-cara { width: 88px; height: 96px; }
+  html .companero-card { padding-left: 12px; }
+  html .aviso.companero-aviso { gap: 8px; padding-left: 10px; flex-wrap: wrap; }
+  .companero-aviso .aviso-contenido { flex-basis: calc(100% - 116px); }
+  .companero-aviso .aviso-accion { margin-left: auto; }
+}

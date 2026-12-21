@@ -1,0 +1,26 @@
+{
+  "editor": "LibreSprite 1.1-dev",
+  "anchoFotograma": 96,
+  "altoFotograma": 96,
+  "columnas": 8,
+  "filas": 16,
+  "estados": {
+    "reposo": { "fila": 0, "repeticiones": 0, "duraciones": [1700, 550, 90, 120, 90, 800, 400, 850] },
+    "hablar": { "fila": 1, "repeticiones": 2, "duraciones": [250, 150, 130, 180, 130, 110, 150, 600] },
+    "celebrar": { "fila": 2, "repeticiones": 1, "duraciones": [180, 130, 130, 130, 130, 130, 160, 1000] },
+    "magia": { "fila": 3, "repeticiones": 1, "duraciones": [300, 160, 160, 160, 160, 160, 160, 1000] },
+    "saludar": { "fila": 4, "repeticiones": 1, "duraciones": [200, 150, 180, 220, 220, 180, 150, 900] },
+    "leer": { "fila": 5, "repeticiones": 1, "duraciones": [200, 200, 500, 500, 280, 500, 200, 900] },
+    "dormir": { "fila": 6, "repeticiones": 1, "duraciones": [200, 250, 450, 800, 800, 500, 250, 900] },
+    "sorpresa": { "fila": 7, "repeticiones": 1, "duraciones": [220, 100, 160, 450, 300, 200, 160, 900] },
+    "pensar": { "fila": 8, "repeticiones": 1, "duraciones": [220, 200, 350, 700, 500, 350, 200, 900] },
+    "caminar": { "fila": 9, "repeticiones": 2, "duraciones": [125, 125, 125, 125, 125, 125, 125, 125] },
+    "reir": { "fila": 10, "repeticiones": 1, "duraciones": [180, 150, 120, 160, 130, 160, 160, 800] },
+    "comer": { "fila": 11, "repeticiones": 1, "duraciones": [200, 220, 220, 450, 200, 320, 200, 850] },
+    "bailar": { "fila": 12, "repeticiones": 1, "duraciones": [180, 160, 160, 160, 160, 160, 160, 650] },
+    "estornudar": { "fila": 13, "repeticiones": 1, "duraciones": [200, 220, 300, 120, 90, 180, 250, 850] },
+    "bostezar": { "fila": 14, "repeticiones": 1, "duraciones": [200, 250, 350, 650, 450, 250, 250, 850] },
+    "presumir": { "fila": 15, "repeticiones": 1, "duraciones": [200, 220, 300, 650, 400, 300, 200, 900] }
+  },
+  "personajes": ["frieren", "fern", "stark", "himmel", "heiter", "eisen"]
+}

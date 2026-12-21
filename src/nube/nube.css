@@ -1,0 +1,21 @@
+.cuenta-nube { margin-bottom: 18px; overflow-wrap: anywhere; }
+.cuenta-nube h2 { margin-bottom: 10px; }
+.cuenta-nube > p { margin-block: 8px; }
+.acciones-nube { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }
+.cuenta-nube .btn { min-height: 44px; white-space: normal; }
+.cerrar-sesion { min-width: 0; }
+.cerrar-sesion-boton { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; }
+.cerrar-sesion-icono { flex: 0 0 24px; }
+.cerrar-sesion-error { color: var(--rose); font: 12px/1.5 var(--lectura); margin: 8px 0; overflow-wrap: anywhere; }
+.cerrar-sesion .nav-i { width: 100%; justify-content: flex-start; }
+.sello > .cerrar-sesion { margin-top: 12px; max-width: 280px; }
+.estado-nube { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #9473b8; }
+.estado-nube--sincronizado { background: #29816f; }
+.estado-nube--conflicto, .estado-nube--error { background: #c7774b; }
+.aviso-nube { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 12px 24px 0; padding: 10px 14px; border: 1px solid var(--line); background: var(--panel); color: var(--tx); border-radius: 12px; font-size: 12px; }
+.aviso-nube .btn { flex-shrink: 0; }
+.copias-nube { margin-top: 20px; }
+.copias-nube article { border-top: 1px solid var(--line); padding-block: 14px; }
+.inicio-nube { min-height: 100dvh; display: grid; place-content: center; gap: 18px; padding: 24px; background: #21182f; color: #dfbfff; font: 16px 'Noto Sans', sans-serif; text-align: center; }
+.inicio-nube button { border: 1px solid #b890db; border-radius: 12px; padding: 12px 20px; background: #d5b1f5; color: #332042; cursor: pointer; }
+@media(max-width:600px) { .aviso-nube { margin: 8px 12px 0; } }

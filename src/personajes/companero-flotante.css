@@ -1,0 +1,92 @@
+/* Una mascota transparente junto al +. El panel sólo existe al tocarla. */
+.companero-dock {
+  position: fixed; z-index: 12; right: 20px; bottom: 24px;
+  display: flex; align-items: flex-end; gap: 4px; background: transparent;
+  color: var(--tx); font-family: var(--lectura); pointer-events: none;
+}
+/* Mantiene el fotograma y la posición al abrir un diálogo, sin blancos ni saltos al volver. */
+.companero-dock[hidden] { display: flex; visibility: hidden; pointer-events: none; }
+.mascota-trayecto { width: clamp(180px, 24vw, 340px); height: 86px; pointer-events: none; }
+.mascota-desplazamiento { position: relative; width: 100%; height: 100%; pointer-events: none; transform: translateX(clamp(calc(-100% + 100px), var(--desplazamiento-paseo, 0px), 0px)); }
+.mascota-flotante {
+  position: absolute; right: 0; bottom: 0; width: 100px; height: 86px; padding: 0;
+  border: 0; border-radius: 12px; background: transparent; box-shadow: none; cursor: pointer;
+  pointer-events: auto; -webkit-tap-highlight-color: transparent; touch-action: pan-y;
+  user-select: none; -webkit-touch-callout: none;
+}
+.mascota-flotante > .retrato-animado {
+  position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); pointer-events: none;
+}
+/* El giro se ancla al cuerpo, sin invertir el botón ni desplazar el báculo. */
+.mascota-trayecto[data-paseo='izquierda'] .mascota-flotante > .retrato-animado[data-estado='caminar'] {
+  transform: translateX(-50%) scaleX(-1);
+}
+.mascota-flotante:focus-visible { outline: 2px solid var(--li); outline-offset: 3px; }
+.companero-nuevo {
+  width: 54px; height: 54px; margin-bottom: 3px; display: grid; place-items: center; flex: none;
+  border: 1px solid color-mix(in srgb, var(--li) 70%, white); border-radius: 18px;
+  padding: 0 0 3px; background: var(--li); color: var(--panel); cursor: pointer; pointer-events: auto;
+  font: 600 31px/1 var(--lectura); box-shadow: 0 5px 14px color-mix(in srgb, var(--li) 28%, transparent);
+}
+.companero-nuevo:hover { filter: brightness(1.1); }
+.companero-nuevo:focus-visible { outline: 3px solid var(--tx); outline-offset: 3px; }
+.app:has(.companero-dock) .hoja { padding-bottom: 140px; }
+body:has([role='dialog']) .companero-dock,
+body:has(dialog[open]) .companero-dock,
+body:has([role='combobox'][aria-expanded='true']) .companero-dock,
+body:has(input:focus, textarea:focus, select:focus, [contenteditable='true']:focus) .companero-dock { visibility: hidden; pointer-events: none; }
+.mascota-ventana .velo { align-items: flex-end; justify-content: flex-end; padding: 22px; }
+.mascota-ventana .modal { max-height: calc(100dvh - 44px); border-radius: 24px; }
+.mascota-ventana .modal-cab { padding: 15px 20px; }
+.mascota-ventana .modal-cab h2 { font-size: 25px; }
+.mascota-ventana .modal-cuerpo { padding: 0 18px 18px; }
+.mascota-escena { display: flex; justify-content: center; align-items: flex-end; height: 168px; }
+.mascota-frase {
+  margin: 0 0 12px; padding: 13px 16px; border: 1px solid var(--line);
+  border-radius: 14px; background: var(--glow); text-align: center;
+  min-height: 54px; display: grid; place-items: center; font-size: 14px; line-height: 1.5;
+}
+.mascota-jugar { display: flex; justify-content: center; gap: 5px; }
+.mascota-jugar button, .mascota-sorpresa {
+  background: transparent; color: var(--tx-dim); border: 1px solid var(--line);
+  border-radius: 9px; min-height: 38px; padding: 6px 9px; cursor: pointer; font-size: 11px;
+}
+.mascota-jugar button:hover, .mascota-sorpresa:hover { background: var(--glow); color: var(--li); }
+.mascota-ocultar { display: block; margin: 9px auto 0; padding: 7px 12px; background: transparent; color: var(--tx-dim); border: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font-size: 11px; }
+.mascota-ventana button:disabled { opacity: .48; cursor: default; }
+.mascota-eleccion { margin: 17px 0 14px; padding: 0; border: 0; min-width: 0; }
+.mascota-eleccion legend { font-size: 12px; font-weight: 600; padding: 0 0 10px; }
+.mascota-elenco { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.mascota-elenco button {
+  display: flex; justify-content: center; align-items: center; gap: 6px; min-height: 40px;
+  border: 1px solid var(--line); border-radius: 10px; background: var(--bg-2); color: var(--tx);
+  font-size: 12px; cursor: pointer;
+}
+.mascota-elenco button[aria-pressed='true'], .mascota-sorpresa[aria-pressed='true'] {
+  border-color: var(--li); background: var(--glow); color: var(--li); box-shadow: inset 0 0 0 1px var(--li);
+}
+.mascota-sorpresa { width: 100%; margin-top: 7px; }
+.companero-acciones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; padding-top: 13px; border-top: 1px solid var(--line); }
+.companero-accion { display: flex; gap: 4px; align-items: center; justify-content: center; min-height: 44px; padding: 4px; border: 0; border-radius: 10px; color: var(--tx); background: var(--bg-2); font-size: 11px; cursor: pointer; }
+.companero-signo { font-size: 21px; line-height: 1; width: 22px; flex: none; }
+.accion-gasto .companero-signo { color: var(--rose); }
+.accion-ingreso .companero-signo { color: var(--mint); }
+.accion-transferencia .companero-signo { color: var(--li); }
+.companero-accion:hover { background: var(--glow); }
+@media (max-width: 860px) {
+  .companero-dock { right: 14px; bottom: calc(max(72px, var(--alto-tabs)) + env(safe-area-inset-bottom) + 10px); flex-direction: column; align-items: center; gap: 0; }
+  .mascota-trayecto { position: absolute; bottom: 56px; right: -8px; width: 70px; height: 86px; }
+  .mascota-flotante { width: 70px; }
+  .mascota-desplazamiento { animation: none !important; transform: none; }
+  /* Una sola figura en la esquina: no se superpone con otra en la tarjeta de saldo. */
+  .app:has(.companero-dock[data-con-personaje='true']) .frieren-saldo { display: none; }
+  .app:has(.companero-dock) .hoja { padding-bottom: calc(230px + env(safe-area-inset-bottom)); }
+  .mascota-ventana .velo { justify-content: center; padding: 12px 12px max(12px, env(safe-area-inset-bottom)); }
+  .mascota-ventana .modal { max-height: calc(100dvh - 24px - env(safe-area-inset-bottom)); }
+}
+@media (max-height: 600px) {
+  .mascota-escena { height: 130px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .companero-dock *, .mascota-ventana * { animation: none !important; transition: none !important; }
+}
